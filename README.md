@@ -1,4 +1,4 @@
-# Course-Registration-Email-Automation--Agentic-AI
+# Course-Registration-Email-Automation: Agentic-AI
 
 ## About the Project
 This project automates course registration confirmation emails using
